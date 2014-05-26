@@ -8,7 +8,8 @@ To use the Query API one has to create the appropriate Query object using StackO
 
 For example to get the hot questions:
 
-<pre  style="font-family:arial;font-size:12px;border:1px dashed #CCCCCC;width:99%;height:auto;overflow:auto;background:#f0f0f0;;background-image:URL(http://2.bp.blogspot.com/_z5ltvMQPaa8/SjJXr_U2YBI/AAAAAAAAAAM/46OqEP32CJ8/s320/codebg.gif);padding:0px;color:#000000;text-align:left;line-height:20px;"><code style="color:#000000;word-wrap:normal;"> StackOverflowApiQueryFactory queryFactory = StackOverflowApiQueryFactory.newInstance("appKey", StackExchangeSite.STACK_OVERFLOW);  
+<pre  style="font-family:arial;font-size:12px;border:1px dashed #CCCCCC;width:99%;height:auto;overflow:auto;background:#f0f0f0;;background-image:URL(http://2.bp.blogspot.com/_z5ltvMQPaa8/SjJXr_U2YBI/AAAAAAAAAAM/46OqEP32CJ8/s320/codebg.gif);padding:0px;color:#000000;text-align:left;line-height:20px;"><code style="color:#000000;word-wrap:normal;"> StackOverflowApiQueryFactory queryFactory = 
+StackOverflowApiQueryFactory.newInstance("appKey", StackExchangeSite.STACK_OVERFLOW);  
  List&lt;Question&gt; questions = queryFactory.newQuestionApiQuery()  
  .withSort(Question.SortOrder.HOT)  
  .withPaging(new Paging(1, 10))  
@@ -26,5 +27,5 @@ Similarly to get a list of users sorted by name:
 </code></pre>
 There are similar Query interfaces for Answers, Comments, Timelines, Badges etc. For a complete list of all available Query interfaces look at the methods of the class StackOverflowApiQueryFactory?. Note that to use the API without the key you will have to create the StackOverflowApiQueryFactory? with null application key.
 
-<pre  style="font-family:arial;font-size:12px;border:1px dashed #CCCCCC;width:99%;height:auto;overflow:auto;background:#f0f0f0;;background-image:URL(http://2.bp.blogspot.com/_z5ltvMQPaa8/SjJXr_U2YBI/AAAAAAAAAAM/46OqEP32CJ8/s320/codebg.gif);padding:0px;color:#000000;text-align:left;line-height:20px;"><code style="color:#000000;word-wrap:normal;"> StackOverflowApiQueryFactory queryFactory = StackOverflowApiQueryFactory.newInstance(null,, StackExchangeSite.STACK_OVERFLOW);  
+<pre  style="font-family:arial;font-size:12px;border:1px dashed #CCCCCC;width:99%;height:auto;overflow:auto;background:#f0f0f0;;background-image:URL(http://2.bp.blogspot.com/_z5ltvMQPaa8/SjJXr_U2YBI/AAAAAAAAAAM/46OqEP32CJ8/s320/codebg.gif);padding:0px;color:#000000;text-align:left;line-height:20px;"><code style="color:#000000;word-wrap:normal;"> StackOverflowApiQueryFactory queryFactory = StackOverflowApiQueryFactory.newInstance(null,StackExchangeSite.STACK_OVERFLOW);  
 </code></pre>
