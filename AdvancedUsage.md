@@ -1,4 +1,4 @@
-``### Introduction
+### Introduction
 This page describes the advanced usage of the API.
 
 ### Details
