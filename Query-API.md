@@ -1,4 +1,4 @@
-Introduction
+### Introduction
 
 The Query API provides a Builder like syntax to the StackOverflow? API. This page gives a few examples of usage of this API.
 
