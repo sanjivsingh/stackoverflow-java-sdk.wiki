@@ -1,10 +1,25 @@
 Introduction
 
-Add your content here.
+This page describes the advanced Search method available with Stack Exchange API V2.x.
 
 Details
 
-Add your content here. Format your content with:
+Following example describes about advance search feature of stack exchange API.
+
+API does provide filtering/selecting questions based of following parameter
+* User Ids
+* Tagged with
+* Not tagged with
+* Title
+* Query String
+* closed
+* Migrated
+* wiki
+* notice
+* accepted
+* min views
+* max answers
+
 
 <pre  style="font-family:arial;font-size:12px;border:1px dashed #CCCCCC;width:99%;height:auto;overflow:auto;background:#f0f0f0;;background-image:URL(http://2.bp.blogspot.com/_z5ltvMQPaa8/SjJXr_U2YBI/AAAAAAAAAAM/46OqEP32CJ8/s320/codebg.gif);padding:0px;color:#000000;text-align:left;line-height:20px;"><code style="color:#000000;word-wrap:normal;">           StackExchangeApiQueryFactory queryFactory = StackExchangeApiQueryFactory  
                      .newInstance("applicationKey",  
