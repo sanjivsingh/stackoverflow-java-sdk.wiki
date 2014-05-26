@@ -22,4 +22,8 @@ Advanced usage like changing API providers or paging through the results are des
 If you plan to use the library in conjunction with Spring framework, this brief tutorial will guide you. Spring Configuration
 
 **[API Design](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/API-Design)**
-A brief design of the API is described here. API Design.
+A brief design of the API is described here. 
+
+**[Switch Site](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Switch-Site)**
+Fetching records from different site are described here.
+
