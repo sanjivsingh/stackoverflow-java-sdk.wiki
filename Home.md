@@ -18,8 +18,8 @@ Examples of using the API asynchronously are described in Asynchronous API.
 **[Advanced Usage](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/AdvancedUsage)**
 Advanced usage like changing API providers or paging through the results are described in Advanced Usage.
 
-**Spring Configuration**
+**[Spring Configuration](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/SpringConfiguration)**
 If you plan to use the library in conjunction with Spring framework, this brief tutorial will guide you. Spring Configuration
 
-**API Design**
+**[API Design](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/API-Design)**
 A brief design of the API is described here. API Design.
