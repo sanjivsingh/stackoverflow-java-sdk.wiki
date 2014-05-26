@@ -28,8 +28,10 @@ A brief design of the API is described here.
 * **[Switch Site](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Switch-Site)**
 Fetching records from different site are described here.
 
+* **[Query API](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Query-API)**
+Query API provides a Builder like syntax to the StackOverflow? API.There are similar Query interfaces for Answers, Comments, Timelines, Badges etc.
+
 * **[Advance Search](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Advance-Search)** 
 Advance search feature available in SDK.
-
 
 For complete stand-alone examples see [Example Source](https://github.com/sanjivsingh/stackoverflow-java-sdk/tree/master/core/src/examples/java/com/google/code/stackexchange/client/examples).
