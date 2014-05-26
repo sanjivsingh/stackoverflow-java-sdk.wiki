@@ -13,22 +13,22 @@ There are two interfaces to the library.
 
 
 ### Features
-**[Asynchronous API](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Asynchronous-API)**
+* **[Asynchronous API](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Asynchronous-API)**
 Examples of using the API asynchronously are described in Asynchronous API.
 
-**[Advanced Usage](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/AdvancedUsage)**
+* **[Advanced Usage](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/AdvancedUsage)**
 Advanced usage like changing API providers or paging through the results are described in Advanced Usage.
 
-**[Spring Configuration](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/SpringConfiguration)**
+* **[Spring Configuration](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/SpringConfiguration)**
 If you plan to use the library in conjunction with Spring framework, this brief tutorial will guide you. Spring Configuration
 
-**[API Design](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/API-Design)**
+* **[API Design](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/API-Design)**
 A brief design of the API is described here. 
 
-**[Switch Site](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Switch-Site)**
+* **[Switch Site](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Switch-Site)**
 Fetching records from different site are described here.
 
-**[Advance Search](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Advance-Search)** 
+* **[Advance Search](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Advance-Search)** 
 Advance search feature available in SDK.
 
 
