@@ -12,7 +12,7 @@ There are two interfaces to the library.
 * Facade Interface
 For complete stand-alone examples see Examples Source.
 
-**Asynchronous API**
+**[Asynchronous API](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Asynchronous-API)**
 Examples of using the API asynchronously are described in Asynchronous API.
 
 **[Advanced Usage](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/AdvancedUsage)**
