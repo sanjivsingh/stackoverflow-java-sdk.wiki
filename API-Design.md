@@ -1,9 +1,10 @@
 ### Introduction
-Add your content here.
+This page describes the API design to fetch records of different type..
 
 ### Details
-Add your content here. Format your content with:
 
-* Text in bold or italic
-* Headings, paragraphs, and lists
-* Automatic links to other wiki pages
+**Question Method**
+
+**Answer Method**
+
+**Tag Method**
