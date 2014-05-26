@@ -10,8 +10,9 @@ There are two interfaces to the library.
 
 * Query Interface
 * Facade Interface
-For complete stand-alone examples see Examples Source.
 
+
+### Features
 **[Asynchronous API](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Asynchronous-API)**
 Examples of using the API asynchronously are described in Asynchronous API.
 
@@ -27,3 +28,8 @@ A brief design of the API is described here.
 **[Switch Site](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Switch-Site)**
 Fetching records from different site are described here.
 
+**[Advance Search](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Advance-Search)** 
+Advance search feature available in SDK.
+
+
+For complete stand-alone examples see Examples Source.
