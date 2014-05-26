@@ -41,3 +41,5 @@ API does provide filtering/selecting questions based of following parameter
                      .withNotice(true).withFilter(filterName).withQuery(query)  
                      .withTags(tagged).withOutTags(nottagged).list();  
 </code></pre>
+
+With Advance Search query method , you can try any conbination of parameter for your selection.
