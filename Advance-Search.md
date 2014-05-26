@@ -1,8 +1,8 @@
-Introduction
+### Introduction
 
 This page describes the advanced Search method available with Stack Exchange API V2.x.
 
-Details
+### Details
 
 Following example describes about advance search feature of stack exchange API.
 
