@@ -1,6 +1,6 @@
 ### Introduction
 
-This page describes the API design to support different site support.
+This page describes the API design to support different site.
 
 ### Details
 One parameter can be used to swich to any site.
