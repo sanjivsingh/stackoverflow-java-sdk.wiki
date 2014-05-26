@@ -15,7 +15,7 @@ For complete stand-alone examples see Examples Source.
 **Asynchronous API**
 Examples of using the API asynchronously are described in Asynchronous API.
 
-**Advanced Usage**
+**[Advanced Usage](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/AdvancedUsage)**
 Advanced usage like changing API providers or paging through the results are described in Advanced Usage.
 
 **Spring Configuration**
