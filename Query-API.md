@@ -18,7 +18,7 @@ StackOverflowApiQueryFactory.newInstance("appKey", StackExchangeSite.STACK_OVERF
  .list();  
 </code></pre>
 
-There are other custom methods available like 
+There are other custom methods available like syntax to the StackOverflow API methode?
 
 * listUnAnsweredQuestions();
 * listUnAnsweredQuestionsByUser();
