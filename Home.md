@@ -1,6 +1,6 @@
 # Welcome to the stackoverflow-java-sdk wiki!
 
-This project aims to provide a Java wrapper to the StackOverflow? API.
+This project aims to provide a Java wrapper to the Stack Exchange ? API.
 
 * Cloned from : http://code.google.com/p/stackoverflow-java-sdk/
 * SDK Support Stack Exchange API V2.2**
@@ -29,7 +29,7 @@ A brief design of the API is described here.
 Fetching records from different site are described here.
 
 * **[Query API](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Query-API)**
-Query API provides a Builder like syntax to the StackOverflow? API.There are similar Query interfaces for Answers, Comments, Timelines, Badges etc.
+Query API provides a Builder like syntax to the Stack Exchange? API.There are similar Query interfaces for Answers, Comments, Timelines, Badges etc.
 
 * **[Advance Search](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Advance-Search)** 
 Advance search feature available in SDK.
