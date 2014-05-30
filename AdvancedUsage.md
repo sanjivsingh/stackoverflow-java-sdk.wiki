@@ -13,7 +13,7 @@ All the lists returned by the Query APU or the Facade API are instances of Paged
  .withTimePeriod(new TimePeriod(LAST_WEEK_DATE, CURRENT_DATE))  
  .withFilter("default")  
  .list();  
- while (questions.getTotal() &gt; (questions.getPageSize() * questions.getPage())) {  
+ while (questions.hasMore()) {  
   questions = query.withPaging(new Paging(questions.getPage() + 1, questions.getPageSize())).list();  
   // do something with questions  
  }  
