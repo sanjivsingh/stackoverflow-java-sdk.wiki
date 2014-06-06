@@ -25,7 +25,7 @@ Following 3 artifacts will be generated after maven build.
 * ./core/target/stackexchange-java-core-XXXX.jar
 * ./schema/target/stackexchange-java-schema-XXXX.jar
 
-Include all JARs three in your classpath, and start experimenting with SDK.
+Include all JARs three in your classpath
 
 Or you simply maven dependency in your project 
 
@@ -45,6 +45,8 @@ Or you simply maven dependency in your project
     &lt;/releases&gt;                       
   &lt;/repository&gt;   
 </code></pre>
+
+and start experimenting with SDK.
 
 ### Features
 * **[Asynchronous API](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Asynchronous-API)**
