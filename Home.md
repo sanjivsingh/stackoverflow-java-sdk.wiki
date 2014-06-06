@@ -65,7 +65,8 @@ Fetching records from different site are described here.
 
 * **[Query API](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Query-API)**
 Query API provides a Builder like syntax to the Stack Exchange? API.There are similar Query interfaces for Answers, Comments, Timelines, Badges etc.
-
+   * Your application must monitor and respect the backoff flag. 
+     
 * **[Advance Search](https://github.com/sanjivsingh/stackoverflow-java-sdk/wiki/Advance-Search)** 
 Advance search feature available in SDK.
 
