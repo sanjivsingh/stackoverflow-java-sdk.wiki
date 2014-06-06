@@ -18,6 +18,9 @@ All the lists returned by the Query APU or the Facade API are instances of Paged
   // do something with questions  
  }  
 </code></pre>
+
+ * Your application have to check **hasMore()** for more questions.
+
 **[Throttle Limit](https://api.stackexchange.com/docs/throttle)**
 
 Read the page about the API's Throttles and Quotas. From that page we can deduce:
