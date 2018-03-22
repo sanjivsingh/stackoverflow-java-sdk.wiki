@@ -42,4 +42,4 @@ API does provide filtering/selecting questions based of following parameter
                      .withTags(tagged).withOutTags(nottagged).list();  
 </code></pre>
 
-With Advance Search query method , you can try any conbination of parameter for your selection.
+With Advance Search query method , you can try any combination of parameter for your selection.
